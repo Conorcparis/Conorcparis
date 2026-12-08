@@ -17,4 +17,4 @@ All part of [HI AI Works](https://www.hiaiworks.com/).
 
 ## Find me
 
-[LinkedIn](https://www.linkedin.com/in/conor-corcoran-8888425) · [YouTube](https://www.youtube.com/@hiaiworks) · [HI AI Works](https://www.hiaiworks.com/)
+[LinkedIn](https://www.linkedin.com/in/conor-corcoran-8888425) · [YouTube](https://www.youtube.com/@hiaiworks) · [HI AI Works](https://www.hiaiworks.com/).
