@@ -1,6 +1,6 @@
 # HI AI Works · Conor Corcoran
 
-Paris. I design and deploy **Agentic Resource Management**: AI agents with a job description, a named manager, a budget and
+I design and deploy **Agentic Resource Management**: AI agents with a job description, a named manager, a budget and
 guardrails, run like a team instead of a pile of tools.
 
 ## What we build
